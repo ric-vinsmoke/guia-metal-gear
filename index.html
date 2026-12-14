@@ -211,47 +211,6 @@
       padding: 1.2rem;
     }
 
-    .jump-bar {
-      position: sticky;
-      top: 52px;
-      z-index: 90;
-      background: rgba(18, 23, 20, 0.96);
-      backdrop-filter: blur(8px);
-      padding: 0.65rem 0.75rem;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-bottom: 1.35rem;
-    }
-
-    .jump-chip {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 0.35rem 0.7rem;
-      font-family: "Rajdhani", sans-serif;
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-decoration: none;
-      transition: all 0.15s ease;
-    }
-
-    .jump-chip:hover {
-      border-color: var(--codec);
-      color: var(--codec);
-      text-decoration: none;
-    }
-
-    .jump-chip.active {
-      background: var(--olive);
-      border-color: var(--olive);
-      color: #0b0e0c;
-    }
-
     .game-card {
       background: var(--surface-2);
       border: 1px solid var(--border);
@@ -262,7 +221,6 @@
       grid-template-columns: 165px 1fr;
       gap: 1.3rem;
       align-items: start;
-      scroll-margin-top: 125px;
     }
 
     .cover-box {
@@ -311,30 +269,6 @@
       padding: 0.85rem 1.05rem;
       border-radius: 0 4px 4px 0;
       margin-top: 1rem;
-    }
-
-    .link-item {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.9rem 1.1rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .link-title {
-      font-weight: 700;
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-
-    .link-tag {
-      font-family: "Rajdhani", sans-serif;
-      font-size: 0.8rem;
-      color: var(--olive);
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      font-weight: 700;
-      margin-bottom: 0.2rem;
     }
 
     @media (max-width: 720px) {
@@ -453,19 +387,6 @@
       <div class="card">
         <h2>Guia em Ordem Cronológica e Como Jogar em Português</h2>
 
-        <div class="jump-bar" aria-label="Atalhos rápidos dos jogos">
-          <a class="jump-chip active" href="#jogo-mgs3">1964 • MGS3</a>
-          <a class="jump-chip" href="#jogo-po">1970 • Portable Ops*</a>
-          <a class="jump-chip" href="#jogo-pw">1974 • Peace Walker</a>
-          <a class="jump-chip" href="#jogo-mgsv">1975–1984 • MGSV (GZ / TPP)</a>
-          <a class="jump-chip" href="#jogo-mg1">1995 • Metal Gear (MSX2)</a>
-          <a class="jump-chip" href="#jogo-mg2">1999 • Metal Gear 2 (MSX2)</a>
-          <a class="jump-chip" href="#jogo-mgs1">2005 • Metal Gear Solid 1</a>
-          <a class="jump-chip" href="#jogo-mgs2">2007–2009 • MGS2</a>
-          <a class="jump-chip" href="#jogo-mgs4">2014 • MGS4</a>
-          <a class="jump-chip" href="#jogo-rising">2018 • Rising: Revengeance</a>
-        </div>
-
         <article id="jogo-mgs3" class="game-card">
           <div>
             <div class="cover-box">
@@ -503,7 +424,7 @@
             <div class="game-meta">Lançamento: 2006 • Plataforma: PSP</div>
             <ul>
               <li><strong>Plataformas:</strong> PSP.</li>
-              <li><strong>Como jogar / acompanhar em português:</strong> Não possui tradução oficial. ROM para emulação de PSP em <a href="https://romsfun.com/roms/playstation-portable/metal-gear-solid-portable-ops.html" target="_blank" rel="noopener noreferrer">RomsFun</a>. Para acompanhar a história: <a href="https://youtube.com/playlist?list=PLmm62-uMw6wSs-8imeG_W-R1xV4xGgIZI&amp;si=afM-36jw1prj6NgJ" target="_blank" rel="noopener noreferrer">playlist de gameplay legendada</a> ou <a href="https://youtu.be/5RczL7B7TpY?is=3bKk0Kuxs7VxwtWl" target="_blank" rel="noopener noreferrer">vídeo com cutscenes legendadas (revisão de completude pendente)</a>.</li>
+              <li><strong>Como jogar / acompanhar em português:</strong> Não possui tradução oficial; por não ter o jogo em português, vale acompanhar pelo YouTube: <a href="https://youtube.com/playlist?list=PLmm62-uMw6wSs-8imeG_W-R1xV4xGgIZI&amp;si=afM-36jw1prj6NgJ" target="_blank" rel="noopener noreferrer">playlist de gameplay legendada</a> ou <a href="https://youtu.be/5RczL7B7TpY?is=3bKk0Kuxs7VxwtWl" target="_blank" rel="noopener noreferrer">vídeo com cutscenes legendadas (revisão de completude pendente)</a>.</li>
             </ul>
             <p class="footnote">*Canonicidade questionável: alguns elementos foram retomados pela série enquanto outros foram contraditos, mas vale a pena jogar.</p>
           </div>
@@ -684,53 +605,8 @@
     <section id="sec-links" class="section-block">
       <div class="card">
         <h2>Links</h2>
-        <p>
-          Central de links úteis reunidos no guia para traduções e patches em português.
-        </p>
-
-        <div class="link-item">
-          <div class="link-tag">MGS3 • PC &amp; PS2 (Emulação)</div>
-          <div class="link-title">Mod PT-BR Master Collection / Patch &amp; ISO PS2</div>
-          <a href="https://www.nexusmods.com/metalgearsolid3mc/mods/17" target="_blank" rel="noopener noreferrer">Nexus Mods (MC Vol. 1)</a> •
-          <a href="https://joao13traducoes.com/2021/09/ps2-metal-gear-solid-3-subsistence-desconhecido/" target="_blank" rel="noopener noreferrer">João13 Traduções (PS2)</a> •
-          <a href="https://isoptbr.com/metal-gear-solid-3-ps2-ptbr/" target="_blank" rel="noopener noreferrer">ISOPTBR (PS2)</a>
-        </div>
-
-        <div class="link-item">
-          <div class="link-tag">Portable Ops* • PSP &amp; História Legendada</div>
-          <div class="link-title">ROM PSP, Playlist de Gameplay e Cutscenes Legendadas</div>
-          <a href="https://romsfun.com/roms/playstation-portable/metal-gear-solid-portable-ops.html" target="_blank" rel="noopener noreferrer">ROM PSP</a> •
-          <a href="https://youtube.com/playlist?list=PLmm62-uMw6wSs-8imeG_W-R1xV4xGgIZI&amp;si=afM-36jw1prj6NgJ" target="_blank" rel="noopener noreferrer">Gameplay Legendada</a> •
-          <a href="https://youtu.be/5RczL7B7TpY?is=3bKk0Kuxs7VxwtWl" target="_blank" rel="noopener noreferrer">Cutscenes Legendadas (revisão pendente)</a>
-        </div>
-
-        <div class="link-item">
-          <div class="link-tag">Metal Gear &amp; Metal Gear 2 (MSX2 / MC Vol. 1)</div>
-          <div class="link-title">Traduções MSX Land, Mods Master Collection e Correções</div>
-          <a href="https://www.nexusmods.com/metalgearandmetalgear2mc/mods/17" target="_blank" rel="noopener noreferrer">Mod PT-BR MC</a> •
-          <a href="https://romhackers.org/traducoes/computador/msx/metal-gear-2-solid-snake-msx-land/" target="_blank" rel="noopener noreferrer">MSX Land (PO.B.R.E)</a> •
-          <a href="https://joao13traducoes.com/2022/03/msx2-metal-gear-2-solid-snake-msx-land/" target="_blank" rel="noopener noreferrer">MSX Land (João13)</a> •
-          <a href="https://github.com/KyrieFrost/metal-gear-2-ptbr" target="_blank" rel="noopener noreferrer">GitHub PT-BR</a>
-        </div>
-
-        <div class="link-item">
-          <div class="link-tag">Metal Gear Solid 1 (PS1 &amp; MC Vol. 1)</div>
-          <div class="link-title">Tradução Brazilian Warriors (MC) e Patch Completo PS1</div>
-          <a href="https://www.nexusmods.com/metalgearsolidmc/mods/25" target="_blank" rel="noopener noreferrer">Brazilian Warriors (Nexus)</a> •
-          <a href="https://www.romhacking.net.br/index.php?topic=3468.0" target="_blank" rel="noopener noreferrer">Tópico MC (Romhacking)</a> •
-          <a href="https://www.romhacking.net.br/index.php?topic=3737.0" target="_blank" rel="noopener noreferrer">Patch PS1 CD1 &amp; CD2 (Romhacking)</a>
-        </div>
-
-        <div class="link-item">
-          <div class="link-tag">Metal Gear Solid 2 (MC Vol. 1 &amp; PS2)</div>
-          <div class="link-title">Tradução MC 2.0 e Patches PT-BR de PS2</div>
-          <a href="https://www.nexusmods.com/metalgearsolid2mc/mods/37" target="_blank" rel="noopener noreferrer">MC Tradução 2.0 (Nexus)</a> •
-          <a href="https://joao13traducoes.com/2017/12/ps2-metal-gear-solid-2-sons-of-liberty-xujozer-jose-victor-e-kingcobra/" target="_blank" rel="noopener noreferrer">Patch PS2 (João13)</a> •
-          <a href="https://romhackers.org/traducoes/console/playstation-2/metal-gear-solid-2-sons-of-liberty-xujozer-jose-victor-e-kingcobra/" target="_blank" rel="noopener noreferrer">PS2 (PO.B.R.E)</a>
-        </div>
-
-        <div class="footnote">
-          Esta seção em breve será atualizada com os links dos jogos em si e também com playlists completas legendadas para quem quiser acompanhar a história como vídeo. Em breve.
+        <div class="footnote" style="margin-top: 0;">
+          Esta seção em breve será atualizada com os links dos jogos em si (Steam, Epic, GOG e lojas oficiais) e também com playlists completas legendadas no YouTube para quem quiser acompanhar a história como vídeo. Em breve.
         </div>
       </div>
     </section>
@@ -740,8 +616,6 @@
     (function () {
       const navLinks = document.querySelectorAll(".nav-link");
       const sections = document.querySelectorAll(".section-block");
-      const jumpChips = document.querySelectorAll(".jump-chip");
-      const gameCards = document.querySelectorAll("#sec-guia .game-card");
 
       function updateScrollSpy() {
         let activeSectionId = sections.length ? sections[0].id : "";
@@ -756,20 +630,6 @@
 
         navLinks.forEach((link) => {
           link.classList.toggle("active", link.getAttribute("href") === "#" + activeSectionId);
-        });
-
-        let activeGameId = gameCards.length ? gameCards[0].id : "";
-        const gameOffset = 175;
-
-        gameCards.forEach((card) => {
-          const rect = card.getBoundingClientRect();
-          if (rect.top <= gameOffset) {
-            activeGameId = card.id;
-          }
-        });
-
-        jumpChips.forEach((chip) => {
-          chip.classList.toggle("active", chip.getAttribute("href") === "#" + activeGameId);
         });
       }
 
