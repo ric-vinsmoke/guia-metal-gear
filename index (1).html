@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia Canônico de Metal Gear — Ordem Cronológica e Onde Jogar em PT-BR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0e0c;
+      --surface: #121714;
+      --surface-2: #18201b;
+      --text: #e6ece8;
+      --muted: #98a89e;
+      --olive: #6c9a5e;
+      --olive-soft: rgba(108, 154, 94, 0.14);
+      --alert: #d93829;
+      --alert-soft: rgba(217, 56, 41, 0.14);
+      --codec: #4ea8de;
+      --border: #253029;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 4rem;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 14, 12, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      padding: 0.65rem 1rem;
+      scrollbar-width: thin;
+    }
+
+    .nav-link {
+      flex: 0 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-family: "Rajdhani", sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+      border-color: var(--olive);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      color: #0b0e0c;
+      background: var(--olive);
+      border-color: var(--olive);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 1.75rem 1rem 0;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #141c17 0%, #0e120f 65%, #1d1110 100%);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--olive);
+      border-radius: 6px;
+      padding: 1.85rem;
+      margin-bottom: 1.75rem;
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: "Rajdhani", sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--olive);
+      background: var(--olive-soft);
+      border: 1px solid rgba(108, 154, 94, 0.35);
+      padding: 0.2rem 0.65rem;
+      border-radius: 3px;
+      margin-bottom: 0.7rem;
+    }
+
+    h1 {
+      font-family: "Rajdhani", sans-serif;
+      font-size: 2.15rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-sub {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .hero-media {
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      aspect-ratio: 16 / 10;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .section-block {
+      scroll-margin-top: 68px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.65rem;
+      margin-bottom: 1.65rem;
+    }
+
+    h2 {
+      font-family: "Rajdhani", sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-family: "Rajdhani", sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--olive);
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+    }
+
+    ol, ul {
+      padding-left: 1.35rem;
+      margin-bottom: 1rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.2rem;
+      margin-top: 0.65rem;
+    }
+
+    .subbox {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.2rem;
+    }
+
+    .jump-bar {
+      position: sticky;
+      top: 52px;
+      z-index: 90;
+      background: rgba(18, 23, 20, 0.96);
+      backdrop-filter: blur(8px);
+      padding: 0.65rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .jump-chip {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.35rem 0.7rem;
+      font-family: "Rajdhani", sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .jump-chip:hover {
+      border-color: var(--codec);
+      color: var(--codec);
+      text-decoration: none;
+    }
+
+    .jump-chip.active {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #0b0e0c;
+    }
+
+    .game-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.3rem;
+      margin-bottom: 1.3rem;
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 1.3rem;
+      align-items: start;
+      scroll-margin-top: 125px;
+    }
+
+    .cover-box {
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0d110e;
+      aspect-ratio: 3 / 4;
+    }
+
+    .cover-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cover-caption {
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 0.35rem;
+    }
+
+    .game-meta {
+      font-size: 0.85rem;
+      color: var(--codec);
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+    }
+
+    a {
+      color: #7cc4fa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footnote {
+      font-size: 0.9rem;
+      color: var(--muted);
+      background: var(--alert-soft);
+      border-left: 3px solid var(--alert);
+      padding: 0.85rem 1.05rem;
+      border-radius: 0 4px 4px 0;
+      margin-top: 1rem;
+    }
+
+    .link-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .link-title {
+      font-weight: 700;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .link-tag {
+      font-family: "Rajdhani", sans-serif;
+      font-size: 0.8rem;
+      color: var(--olive);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 1.3rem;
+      }
+      .game-card {
+        grid-template-columns: 1fr;
+      }
+      .cover-box {
+        max-width: 190px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 1.65rem;
+      }
+      .card {
+        padding: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Navegação principal do guia">
+    <div class="topbar-inner">
+      <a class="nav-link active" href="#sec-intro">Introdução</a>
+      <a class="nav-link" href="#sec-ordens">Ordens</a>
+      <a class="nav-link" href="#sec-guia">Guia Cronológico</a>
+      <a class="nav-link" href="#sec-links">Links</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="hero">
+      <div>
+        <span class="eyebrow">Cânone Oficial • Edição em Português</span>
+        <h1>Guia Canônico de Metal Gear</h1>
+        <p class="hero-sub">
+          Ordem de lançamento, ordem cronológica, plataformas atualizadas (incluindo <em>The Legacy Collection</em> e <em>Master Collection</em>), capas junto aos jogos e links para jogar em português.
+        </p>
+      </div>
+      <div class="hero-media">
+        <img
+          src="https://preview.redd.it/which-metal-gear-solid-title-has-the-best-stealth-v0-zdggdbgigpye1.png?width=640&crop=smart&auto=webp&s=3e29dd645fab77f2f44bb6ac6526f737b277a213"
+          alt="Arte tática em verde-oliva de Metal Gear Solid 3: Snake Eater"
+          onerror="this.style.display='none'"
+        />
+      </div>
+    </header>
+
+    <section id="sec-intro" class="section-block">
+      <div class="card">
+        <h2>Introdução</h2>
+        <p>
+          Criada por <strong>Hideo Kojima</strong> e iniciada em <strong>1987</strong>, a franquia <em>Metal Gear</em> redefiniu o gênero <em>stealth</em> nos videogames ao priorizar a infiltração, a estratégia e a narrativa cinematográfica em vez do confronto direto. Ao longo das décadas, sua história canônica — repleta de reviravoltas, conspirações globais, clones, inteligências artificiais e saltos temporais — conquistou legiões de fãs, mas também se tornou famosa pela complexidade.
+        </p>
+        <p>
+          O propósito deste guia é ajudar os fãs brasileiros a compreenderem essa cronologia de forma clara e organizada. Por isso, vamos desconsiderar todos os jogos e spin-offs não canônicos — como a versão de NES do primeiro jogo e títulos como <em>Metal Gear Survive</em> —, concentrando-nos apenas no que faz parte do cânone oficial (com as devidas observações sobre <em>Portable Ops*</em> e <em>Metal Gear Rising: Revengeance</em>).
+        </p>
+        <p>
+          Você pode encarar a jornada tanto pela <strong>ordem de lançamento</strong> quanto pela <strong>ordem cronológica</strong> — cada caminho muda a forma como certas reviravoltas e conexões batem em você. Se quiser extrair o máximo da história, a minha recomendação pessoal para uma compreensão bem mais completa é <strong>zerar pelo menos uma vez em cada ordem</strong> todos os jogos da lista.
+        </p>
+      </div>
+    </section>
+
+    <section id="sec-ordens" class="section-block">
+      <div class="card">
+        <h2>Ordem de Lançamento e Ordem Cronológica</h2>
+
+        <div class="grid-2">
+          <div class="subbox">
+            <h3>Ordem de Lançamento</h3>
+            <ol>
+              <li><strong>Metal Gear</strong> — MSX2 (1987)</li>
+              <li><strong>Metal Gear 2: Solid Snake</strong> — MSX2 (1990)</li>
+              <li><strong>Metal Gear Solid</strong> — PS1 (1998)</li>
+              <li><strong>Metal Gear Solid 2: Sons of Liberty</strong> — PS2 (2001)</li>
+              <li><strong>Metal Gear Solid 3: Snake Eater</strong> — PS2 (2004)</li>
+              <li><strong>Metal Gear Solid: Portable Ops*</strong> — PSP (2006)</li>
+              <li><strong>Metal Gear Solid 4: Guns of the Patriots</strong> — PS3 (2008)</li>
+              <li><strong>Metal Gear Solid: Peace Walker</strong> — PSP (2010)</li>
+              <li><strong>Metal Gear Rising: Revengeance</strong> — PS3, Xbox 360, PC (2013)</li>
+              <li><strong>Metal Gear Solid V: Ground Zeroes</strong> — PS3, PS4, Xbox 360, Xbox One, PC (2014)</li>
+              <li><strong>Metal Gear Solid V: The Phantom Pain</strong> — PS3, PS4, Xbox 360, Xbox One, PC (2015)</li>
+            </ol>
+          </div>
+
+          <div class="subbox">
+            <h3>Ordem Cronológica (Na História)</h3>
+            <ol>
+              <li><strong>Metal Gear Solid 3: Snake Eater</strong> — 1964</li>
+              <li><strong>Metal Gear Solid: Portable Ops*</strong> — 1970</li>
+              <li><strong>Metal Gear Solid: Peace Walker</strong> — 1974</li>
+              <li><strong>Metal Gear Solid V: Ground Zeroes</strong> — 1975</li>
+              <li><strong>Metal Gear Solid V: The Phantom Pain</strong> — 1984</li>
+              <li><strong>Metal Gear</strong> — 1995</li>
+              <li><strong>Metal Gear 2: Solid Snake</strong> — 1999</li>
+              <li><strong>Metal Gear Solid</strong> — 2005</li>
+              <li><strong>Metal Gear Solid 2: Sons of Liberty</strong> — 2007–2009</li>
+              <li><strong>Metal Gear Solid 4: Guns of the Patriots</strong> — 2014</li>
+              <li><strong>Metal Gear Rising: Revengeance</strong> — 2018</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="footnote">
+          <strong>*Nota sobre <em>Metal Gear Solid: Portable Ops</em>:</strong> Sua canonicidade é questionável — alguns elementos foram retomados pela série, enquanto outros acabaram contraditos —, mas ainda assim vale a pena jogar.<br />
+          <strong>Nota sobre <em>Metal Gear Rising: Revengeance</em>:</strong> Considerado canônico neste guia por não contradizer o cânone principal e ter contado com o aval/desejo de Hideo Kojima para sua realização.<br />
+          <strong>Nota sobre <em>Metal Gear Solid: The Legacy Collection</em> (PS3):</strong> Reúne no PlayStation 3 todos os jogos principais até o <em>Metal Gear Solid 4</em> (incluindo <em>MG1</em> e <em>MG2</em> via <em>MGS3 HD</em>, <em>MGS1</em> via código de PSOne Classics, <em>MGS2 HD</em>, <em>MGS3 HD</em>, <em>MGS4</em> e <em>Peace Walker HD</em>).
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-guia" class="section-block">
+      <div class="card">
+        <h2>Guia em Ordem Cronológica e Como Jogar em Português</h2>
+
+        <div class="jump-bar" aria-label="Atalhos rápidos dos jogos">
+          <a class="jump-chip active" href="#jogo-mgs3">1964 • MGS3</a>
+          <a class="jump-chip" href="#jogo-po">1970 • Portable Ops*</a>
+          <a class="jump-chip" href="#jogo-pw">1974 • Peace Walker</a>
+          <a class="jump-chip" href="#jogo-mgsv">1975–1984 • MGSV (GZ / TPP)</a>
+          <a class="jump-chip" href="#jogo-mg1">1995 • Metal Gear (MSX2)</a>
+          <a class="jump-chip" href="#jogo-mg2">1999 • Metal Gear 2 (MSX2)</a>
+          <a class="jump-chip" href="#jogo-mgs1">2005 • Metal Gear Solid 1</a>
+          <a class="jump-chip" href="#jogo-mgs2">2007–2009 • MGS2</a>
+          <a class="jump-chip" href="#jogo-mgs4">2014 • MGS4</a>
+          <a class="jump-chip" href="#jogo-rising">2018 • Rising: Revengeance</a>
+        </div>
+
+        <article id="jogo-mgs3" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://preview.redd.it/which-metal-gear-solid-title-has-the-best-stealth-v0-zdggdbgigpye1.png?width=640&crop=smart&auto=webp&s=3e29dd645fab77f2f44bb6ac6526f737b277a213"
+                alt="Arte de Metal Gear Solid 3: Snake Eater"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">MGS3: Snake Eater</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid 3: Snake Eater (1964)</h3>
+            <div class="game-meta">Original: 2004 • Remake (Delta): PS5, Xbox Series X/S e PC</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PS2 (original), PS3 (<em>HD Collection</em> e <em>The Legacy Collection</em>), Xbox 360 (retrocompatível no Xbox One e Series X/S), PS4, PS5, Xbox Series X/S, Nintendo Switch (e retrocompatível no Switch 2) e PC (<em>Master Collection Vol. 1</em>), além da edição portátil fiel de <strong>Nintendo 3DS</strong> (<em>Snake Eater 3D</em>) e do remake <strong>Metal Gear Solid Δ: Snake Eater</strong> (PS5, Xbox Series X/S e PC), incluído aqui por manter a obra fiel <em>ipsis litteris</em>.</li>
+              <li><strong>Como jogar em português:</strong> Jogar pelo <strong>Metal Gear Solid Δ: Snake Eater</strong> costuma ser uma experiência bem mais legal pelos gráficos repaginados e ainda conta com tradução oficial em português. Se o seu PC ou console não rodar o <em>Delta</em>, dá para ir tranquilo nas ISOs de PS2 (<em>Subsistence</em>) traduzidas em PT-BR — como as opções em <a href="https://joao13traducoes.com/2021/09/ps2-metal-gear-solid-3-subsistence-desconhecido/" target="_blank" rel="noopener noreferrer">João13 Traduções</a> e <a href="https://isoptbr.com/metal-gear-solid-3-ps2-ptbr/" target="_blank" rel="noopener noreferrer">ISOPTBR</a> — ou usar a tradução de fã na <em>Master Collection Vol. 1</em> (PC) via <a href="https://www.nexusmods.com/metalgearsolid3mc/mods/17" target="_blank" rel="noopener noreferrer">Nexus Mods</a>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-po" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/pt/e/e1/Metal_Gear_Portable_Ops_-_North-american_cover.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Capa de Metal Gear Solid: Portable Ops"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">Portable Ops*</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid: Portable Ops* (1970)</h3>
+            <div class="game-meta">Lançamento: 2006 • Plataforma: PSP</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PSP.</li>
+              <li><strong>Como jogar / acompanhar em português:</strong> Não possui tradução oficial. ROM para emulação de PSP em <a href="https://romsfun.com/roms/playstation-portable/metal-gear-solid-portable-ops.html" target="_blank" rel="noopener noreferrer">RomsFun</a>. Para acompanhar a história: <a href="https://youtube.com/playlist?list=PLmm62-uMw6wSs-8imeG_W-R1xV4xGgIZI&amp;si=afM-36jw1prj6NgJ" target="_blank" rel="noopener noreferrer">playlist de gameplay legendada</a> ou <a href="https://youtu.be/5RczL7B7TpY?is=3bKk0Kuxs7VxwtWl" target="_blank" rel="noopener noreferrer">vídeo com cutscenes legendadas (revisão de completude pendente)</a>.</li>
+            </ul>
+            <p class="footnote">*Canonicidade questionável: alguns elementos foram retomados pela série enquanto outros foram contraditos, mas vale a pena jogar.</p>
+          </div>
+        </article>
+
+        <article id="jogo-pw" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/en/8/86/Metal_Gear_Solid_Peace_Walker_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Capa de Metal Gear Solid: Peace Walker"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">Peace Walker</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid: Peace Walker (1974)</h3>
+            <div class="game-meta">Original: 2010 • HD / Legacy / Master Collection Vol. 2</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PSP (original), PS3 (<em>HD Collection</em> e <em>The Legacy Collection</em>), Xbox 360 (retrocompatível no Xbox One e Series X/S), PC, PS5, Xbox Series X/S, Nintendo Switch e Switch 2 (<em>Master Collection Vol. 2</em>).</li>
+              <li><strong>Como jogar em português:</strong> Já vem legendado oficialmente em português na <em>Master Collection Vol. 2</em> (PC e consoles compatíveis). Nas versões antigas (PSP, PS3, Xbox 360), não conta com tradução oficial nem patch concluído para emulação.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-mgsv" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/pt/1/19/MGS5_TPP.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Capa de Metal Gear Solid V: The Phantom Pain"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">MGSV: The Phantom Pain</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid V: Ground Zeroes (1975) &amp; The Phantom Pain (1984)</h3>
+            <div class="game-meta">Lançamentos: 2014 e 2015 • Legendas oficiais em todas as versões</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PC (Steam), PS4, Xbox One, PS3 e Xbox 360, jogáveis via retrocompatibilidade no PS5 e Xbox Series X/S (com recomendação para <em>Metal Gear Solid V: The Definitive Experience</em>).</li>
+              <li><strong>Como jogar em português:</strong> Ambos já contam com legendas oficiais em português em todas as suas versões.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-mg1" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/en/b/bd/Metal_Gear_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Capa de Metal Gear (MSX2)"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">Metal Gear (MSX2)</div>
+          </div>
+          <div>
+            <h3>Metal Gear (1995 na cronologia — MSX2, 1987)</h3>
+            <div class="game-meta">Computador MSX2 • Emular no PC é mais indicado que no celular</div>
+            <ul>
+              <li><strong>Plataformas:</strong> MSX2 (original), PS2 (<em>MGS3: Subsistence</em>), PS3 (<em>MGS3 HD</em> e <em>The Legacy Collection</em>), Xbox 360 (retrocompatível no Xbox One e Series X/S), PC, PS4, PS5, Xbox Series X/S, Nintendo Switch e retrocompatível no Switch 2 (<em>Master Collection Vol. 1</em>). A versão de NES não é canônica.</li>
+              <li><strong>Dica de jogabilidade:</strong> Como o MSX era um computador, é indicado emular no computador; no celular, a jogabilidade pode ser bem chata.</li>
+              <li><strong>Como jogar em português:</strong> <a href="https://www.nexusmods.com/metalgearandmetalgear2mc/mods/17" target="_blank" rel="noopener noreferrer">Mod PT-BR na Master Collection (Nexus Mods)</a>, <a href="https://www.nexusmods.com/games/metalgearandmetalgear2mc" target="_blank" rel="noopener noreferrer">Hub de mods MG1 &amp; MG2 (Nexus Mods)</a> e <a href="https://www.reddit.com/r/metalgearsolid/comments/1xh337i/mgshdfix_500_released_metal_gear_1_2_restored/" target="_blank" rel="noopener noreferrer">Atualizações e correções na comunidade (Reddit)</a>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-mg2" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/en/1/14/Metal_Gear_2_Boxart.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Capa de Metal Gear 2: Solid Snake (MSX2)"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">Metal Gear 2: Solid Snake</div>
+          </div>
+          <div>
+            <h3>Metal Gear 2: Solid Snake (1999 na cronologia — MSX2, 1990)</h3>
+            <div class="game-meta">Computador MSX2 • Emular no PC é mais indicado que no celular</div>
+            <ul>
+              <li><strong>Plataformas:</strong> MSX2 (original), PS2 (<em>MGS3: Subsistence</em>), PS3 (<em>MGS3 HD</em> e <em>The Legacy Collection</em>), Xbox 360 (retrocompatível no Xbox One e Series X/S), PC, PS4, PS5, Xbox Series X/S, Nintendo Switch e retrocompatível no Switch 2 (<em>Master Collection Vol. 1</em>).</li>
+              <li><strong>Dica de jogabilidade:</strong> Por ser um jogo de MSX (computador), recomenda-se emular no PC em vez do celular para evitar jogabilidade desconfortável/chata.</li>
+              <li><strong>Como jogar em português:</strong> <a href="https://romhackers.org/traducoes/computador/msx/metal-gear-2-solid-snake-msx-land/" target="_blank" rel="noopener noreferrer">Tradução MSX Land (PO.B.R.E)</a>, <a href="https://joao13traducoes.com/2022/03/msx2-metal-gear-2-solid-snake-msx-land/" target="_blank" rel="noopener noreferrer">Detalhes do patch MSX Land (João13 Traduções)</a> e <a href="https://github.com/KyrieFrost/metal-gear-2-ptbr" target="_blank" rel="noopener noreferrer">Projeto PT-BR no GitHub</a>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-mgs1" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://preview.redd.it/favorite-cover-art-heres-mine-love-mgs1s-aesthetic-v0-ogrirf7jue2b1.jpg?auto=webp&s=af1e4688140dcc29559dba6c980fad3e685df191"
+                alt="Capa de Metal Gear Solid (PS1)"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">Metal Gear Solid (PS1)</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid (2005 na cronologia — PS1, 1998)</h3>
+            <div class="game-meta">PS1 • PC • PS3 / Legacy • Master Collection Vol. 1</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PS1, PC (clássico / GOG), PS3 (incluindo <em>The Legacy Collection</em>), PSP, PS Vita, PC, PS4, PS5, Xbox Series X/S, Nintendo Switch e retrocompatível no Switch 2 (<em>Master Collection Vol. 1</em>).</li>
+              <li><strong>Como jogar em português:</strong> Na edição da <em>Master Collection Vol. 1</em> (PC): <a href="https://www.nexusmods.com/metalgearsolidmc/mods/25" target="_blank" rel="noopener noreferrer">Mod PT-BR Brazilian Warriors (Nexus Mods)</a> e <a href="https://www.romhacking.net.br/index.php?topic=3468.0" target="_blank" rel="noopener noreferrer">Tópico oficial (Fórum Romhacking)</a>. Para a versão de PS1 (CDs 1 e 2), cuja estrutura de legendas sempre foi complexa: <a href="https://www.romhacking.net.br/index.php?topic=3737.0" target="_blank" rel="noopener noreferrer">Patch completo PT-BR para PS1 (Fórum Romhacking)</a>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-mgs2" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/pt/7/72/Metal_Gear_Solid_2_capa.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Capa de Metal Gear Solid 2: Sons of Liberty"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">MGS2: Sons of Liberty</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid 2: Sons of Liberty (2007–2009)</h3>
+            <div class="game-meta">Original: 2001 • HD / Legacy / Master Collection Vol. 1</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PS2, Xbox original e PC (<em>Substance</em>), PS3 (<em>HD Collection</em> e <em>The Legacy Collection</em>), Xbox 360 (retrocompatível no Xbox One e Series X/S), PS Vita, PC, PS4, PS5, Xbox Series X/S, Nintendo Switch e retrocompatível no Switch 2 (<em>Master Collection Vol. 1</em>).</li>
+              <li><strong>Como jogar em português:</strong> Para <em>Master Collection Vol. 1</em> (PC): <a href="https://www.nexusmods.com/metalgearsolid2mc/mods/37" target="_blank" rel="noopener noreferrer">Tradução PT-BR 2.0 (Nexus Mods)</a>. Para emular no PS2: <a href="https://joao13traducoes.com/2017/12/ps2-metal-gear-solid-2-sons-of-liberty-xujozer-jose-victor-e-kingcobra/" target="_blank" rel="noopener noreferrer">Patch PT-BR PS2 (João13 Traduções)</a> e <a href="https://romhackers.org/traducoes/console/playstation-2/metal-gear-solid-2-sons-of-liberty-xujozer-jose-victor-e-kingcobra/" target="_blank" rel="noopener noreferrer">Tradução PT-BR PS2 (PO.B.R.E)</a>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-mgs4" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/pt/1/19/MGS5_TPP.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Arte da franquia Metal Gear Solid"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">MGS4: Guns of the Patriots</div>
+          </div>
+          <div>
+            <h3>Metal Gear Solid 4: Guns of the Patriots (2014)</h3>
+            <div class="game-meta">Original: 2008 (PS3 / Legacy) • Master Collection Vol. 2</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PS3 (original e <em>The Legacy Collection</em>) e PC, PS5, Xbox Series X/S, Nintendo Switch e Switch 2 (<em>Master Collection Vol. 2</em>, única edição oficial fora do PS3).</li>
+              <li><strong>Como jogar em português:</strong> A edição da <em>Master Collection Vol. 2</em> já vem legendada oficialmente em português. Para emulação em PS3, não há legendas oficiais em português nem confirmação de patch completo em PT-BR.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="jogo-rising" class="game-card">
+          <div>
+            <div class="cover-box">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/pt/7/72/Metal_Gear_Solid_2_capa.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Arte da franquia Metal Gear"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="cover-caption">Metal Gear Rising: Revengeance</div>
+          </div>
+          <div>
+            <h3>Metal Gear Rising: Revengeance (2018)</h3>
+            <div class="game-meta">Lançamento: 2013 • Legendas nativas em português</div>
+            <ul>
+              <li><strong>Plataformas:</strong> PC (Steam), PS3 e Xbox 360 (com retrocompatibilidade no Xbox One e Xbox Series X/S).</li>
+              <li><strong>Como jogar em português:</strong> Já vem legendado nativamente em português.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sec-links" class="section-block">
+      <div class="card">
+        <h2>Links</h2>
+        <p>
+          Central de links úteis reunidos no guia para traduções e patches em português.
+        </p>
+
+        <div class="link-item">
+          <div class="link-tag">MGS3 • PC &amp; PS2 (Emulação)</div>
+          <div class="link-title">Mod PT-BR Master Collection / Patch &amp; ISO PS2</div>
+          <a href="https://www.nexusmods.com/metalgearsolid3mc/mods/17" target="_blank" rel="noopener noreferrer">Nexus Mods (MC Vol. 1)</a> •
+          <a href="https://joao13traducoes.com/2021/09/ps2-metal-gear-solid-3-subsistence-desconhecido/" target="_blank" rel="noopener noreferrer">João13 Traduções (PS2)</a> •
+          <a href="https://isoptbr.com/metal-gear-solid-3-ps2-ptbr/" target="_blank" rel="noopener noreferrer">ISOPTBR (PS2)</a>
+        </div>
+
+        <div class="link-item">
+          <div class="link-tag">Portable Ops* • PSP &amp; História Legendada</div>
+          <div class="link-title">ROM PSP, Playlist de Gameplay e Cutscenes Legendadas</div>
+          <a href="https://romsfun.com/roms/playstation-portable/metal-gear-solid-portable-ops.html" target="_blank" rel="noopener noreferrer">ROM PSP</a> •
+          <a href="https://youtube.com/playlist?list=PLmm62-uMw6wSs-8imeG_W-R1xV4xGgIZI&amp;si=afM-36jw1prj6NgJ" target="_blank" rel="noopener noreferrer">Gameplay Legendada</a> •
+          <a href="https://youtu.be/5RczL7B7TpY?is=3bKk0Kuxs7VxwtWl" target="_blank" rel="noopener noreferrer">Cutscenes Legendadas (revisão pendente)</a>
+        </div>
+
+        <div class="link-item">
+          <div class="link-tag">Metal Gear &amp; Metal Gear 2 (MSX2 / MC Vol. 1)</div>
+          <div class="link-title">Traduções MSX Land, Mods Master Collection e Correções</div>
+          <a href="https://www.nexusmods.com/metalgearandmetalgear2mc/mods/17" target="_blank" rel="noopener noreferrer">Mod PT-BR MC</a> •
+          <a href="https://romhackers.org/traducoes/computador/msx/metal-gear-2-solid-snake-msx-land/" target="_blank" rel="noopener noreferrer">MSX Land (PO.B.R.E)</a> •
+          <a href="https://joao13traducoes.com/2022/03/msx2-metal-gear-2-solid-snake-msx-land/" target="_blank" rel="noopener noreferrer">MSX Land (João13)</a> •
+          <a href="https://github.com/KyrieFrost/metal-gear-2-ptbr" target="_blank" rel="noopener noreferrer">GitHub PT-BR</a>
+        </div>
+
+        <div class="link-item">
+          <div class="link-tag">Metal Gear Solid 1 (PS1 &amp; MC Vol. 1)</div>
+          <div class="link-title">Tradução Brazilian Warriors (MC) e Patch Completo PS1</div>
+          <a href="https://www.nexusmods.com/metalgearsolidmc/mods/25" target="_blank" rel="noopener noreferrer">Brazilian Warriors (Nexus)</a> •
+          <a href="https://www.romhacking.net.br/index.php?topic=3468.0" target="_blank" rel="noopener noreferrer">Tópico MC (Romhacking)</a> •
+          <a href="https://www.romhacking.net.br/index.php?topic=3737.0" target="_blank" rel="noopener noreferrer">Patch PS1 CD1 &amp; CD2 (Romhacking)</a>
+        </div>
+
+        <div class="link-item">
+          <div class="link-tag">Metal Gear Solid 2 (MC Vol. 1 &amp; PS2)</div>
+          <div class="link-title">Tradução MC 2.0 e Patches PT-BR de PS2</div>
+          <a href="https://www.nexusmods.com/metalgearsolid2mc/mods/37" target="_blank" rel="noopener noreferrer">MC Tradução 2.0 (Nexus)</a> •
+          <a href="https://joao13traducoes.com/2017/12/ps2-metal-gear-solid-2-sons-of-liberty-xujozer-jose-victor-e-kingcobra/" target="_blank" rel="noopener noreferrer">Patch PS2 (João13)</a> •
+          <a href="https://romhackers.org/traducoes/console/playstation-2/metal-gear-solid-2-sons-of-liberty-xujozer-jose-victor-e-kingcobra/" target="_blank" rel="noopener noreferrer">PS2 (PO.B.R.E)</a>
+        </div>
+
+        <div class="footnote">
+          Esta seção em breve será atualizada com os links dos jogos em si e também com playlists completas legendadas para quem quiser acompanhar a história como vídeo. Em breve.
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const navLinks = document.querySelectorAll(".nav-link");
+      const sections = document.querySelectorAll(".section-block");
+      const jumpChips = document.querySelectorAll(".jump-chip");
+      const gameCards = document.querySelectorAll("#sec-guia .game-card");
+
+      function updateScrollSpy() {
+        let activeSectionId = sections.length ? sections[0].id : "";
+        const sectionOffset = 110;
+
+        sections.forEach((sec) => {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= sectionOffset) {
+            activeSectionId = sec.id;
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === "#" + activeSectionId);
+        });
+
+        let activeGameId = gameCards.length ? gameCards[0].id : "";
+        const gameOffset = 175;
+
+        gameCards.forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          if (rect.top <= gameOffset) {
+            activeGameId = card.id;
+          }
+        });
+
+        jumpChips.forEach((chip) => {
+          chip.classList.toggle("active", chip.getAttribute("href") === "#" + activeGameId);
+        });
+      }
+
+      window.addEventListener("scroll", updateScrollSpy, { passive: true });
+      updateScrollSpy();
+    })();
+  </script>
+</body>
+</html>
